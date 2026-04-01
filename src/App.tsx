@@ -824,30 +824,45 @@ export default function App() {
           </aside>
 
           <section className="detail-panel">
-            <section className="hero-card hero-preview-card hero-preview-stage">
-              <div className="hero-preview hero-preview-stage">
-                <div ref={heroStackRef} className="hero-stack hero-stack-stage">
-                  {heroStackJobs.length > 0 ? (
-                    heroStackJobs.map((job, index) => {
-                      const stackProbe = job.probe;
+              <section className="hero-card hero-preview-card hero-preview-stage">
+                <div className="hero-preview hero-preview-stage">
+                  <div
+                    ref={heroStackRef}
+                    className="hero-stack hero-stack-stage"
+                    onClick={() => void pickFiles()}
+                    role="button"
+                    tabIndex={0}
+                    onKeyDown={(event) => {
+                      if (event.key === "Enter" || event.key === " ") {
+                        event.preventDefault();
+                        void pickFiles();
+                      }
+                    }}
+                    aria-label={text.addFiles}
+                  >
+                    {heroStackJobs.length > 0 ? (
+                      heroStackJobs.map((job, index) => {
+                        const stackProbe = job.probe;
                       const stackFps =
                         stackProbe?.sourceFrameRate != null
                           ? fpsDisplay(stackProbe.sourceFrameRate, text.locale)
                           : text.unknown;
 
                       return (
-                        <button
-                          type="button"
-                          key={job.id}
-                          className={`hero-stack-card hero-stack-card-${index} ${
-                            index === 0 ? "hero-stack-card-active" : ""
-                          }`}
-                          onClick={() => setSelectedJobId(job.id)}
-                          aria-pressed={selectedJobId === job.id}
-                          aria-label={`Show preview for ${stackProbe?.fileName ?? "queued clip"}`}
-                        >
-                          <div className="hero-stack-media">
-                            {stackProbe?.thumbnailDataUrl ? (
+                          <button
+                            type="button"
+                            key={job.id}
+                            className={`hero-stack-card hero-stack-card-${index} ${
+                              index === 0 ? "hero-stack-card-active" : ""
+                            }`}
+                            onClick={(event) => {
+                              event.stopPropagation();
+                              void pickFiles();
+                            }}
+                            aria-label={text.addFiles}
+                          >
+                            <div className="hero-stack-media">
+                              {stackProbe?.thumbnailDataUrl ? (
                               <img src={stackProbe.thumbnailDataUrl} alt={stackProbe.fileName} />
                             ) : (
                               <div className="hero-preview-empty">
@@ -873,15 +888,18 @@ export default function App() {
                         const isFront = visualPosition === 0;
 
                         return (
-                          <button
-                            type="button"
-                            key={`empty-stack-${cardIndex}`}
-                            className={`hero-stack-card hero-stack-card-${visualPosition} hero-stack-card-empty ${
-                              isFront ? "hero-stack-card-launch" : ""
-                            }`}
-                            onClick={() => void pickFiles()}
-                            aria-label={text.addFiles}
-                          >
+                            <button
+                              type="button"
+                              key={`empty-stack-${cardIndex}`}
+                              className={`hero-stack-card hero-stack-card-${visualPosition} hero-stack-card-empty ${
+                                isFront ? "hero-stack-card-launch" : ""
+                              }`}
+                              onClick={(event) => {
+                                event.stopPropagation();
+                                void pickFiles();
+                              }}
+                              aria-label={text.addFiles}
+                            >
                             {isFront ? (
                               <div className="hero-preview-empty">
                                 <span className="preview-mark">

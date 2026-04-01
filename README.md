@@ -21,29 +21,17 @@ It probes each source first, keeps the original resolution, matches the source a
 
 ## Screenshots
 
-### Idle Workspace
+### Empty Start
 
-![Frame Conversion overview](docs/screenshots/frame-conversion-screen-1.png)
+![Frame Conversion empty workspace](docs/screenshots/frame-conversion-screen-1.png)
 
-The empty-state layout keeps the batch queue, thumbnail stage, output controls, metadata card, and status cards visible at the default window size.
+The idle workspace starts with an empty queue, a click-or-drop thumbnail stage, and the conversion controls already visible at the default window size.
 
-### Native File Picker
+### Multi-Clip Workspace
 
-![Frame Conversion file picker](docs/screenshots/frame-conversion-screen-2.png)
+![Frame Conversion multi-clip queue](docs/screenshots/frame-conversion-screen-3.png)
 
-`Add files` opens the native Windows picker so clips can be added directly from the desktop workflow.
-
-### Queue + Metadata Flow
-
-![Frame Conversion ready state](docs/screenshots/frame-conversion-screen-3.png)
-
-Each queued item exposes detected FPS, bitrate, codec strategy, duration, and output rule information.
-
-### Thumbnail Preview Stage
-
-![Frame Conversion thumbnail stack](docs/screenshots/frame-conversion-screen-4.png)
-
-Queued clips surface as a layered thumbnail preview stage so you can inspect the selected frame card before conversion.
+Once multiple videos are queued, the left-side batch list, stacked thumbnail preview, selected clip metadata, and delivery controls stay aligned in a single workspace.
 
 ## Current Delivery Rules
 
