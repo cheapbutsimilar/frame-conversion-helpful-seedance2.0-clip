@@ -1,6 +1,6 @@
 # Frame Conversion
 
-![version](https://img.shields.io/badge/version-0.1.0-blue)
+![version](https://img.shields.io/badge/version-0.1.1-blue)
 ![platform](https://img.shields.io/badge/platform-Windows-lightgrey)
 ![tauri](https://img.shields.io/badge/Tauri-2-orange)
 ![react](https://img.shields.io/badge/React-19-61DAFB)
@@ -90,8 +90,8 @@ release/
 Typical output paths:
 
 ```text
-release/FrameConversion_0.1.0_portable/
-release/FrameConversion_0.1.0_portable.zip
+release/FrameConversion_0.1.1_portable/
+release/FrameConversion_0.1.1_portable.zip
 ```
 
 ## Project Structure

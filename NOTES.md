@@ -31,6 +31,6 @@ npm run portable:build
 ## Artifact Paths
 
 ```text
-release/FrameConversion_0.1.0_portable/
-release/FrameConversion_0.1.0_portable.zip
+release/FrameConversion_0.1.1_portable/
+release/FrameConversion_0.1.1_portable.zip
 ```
