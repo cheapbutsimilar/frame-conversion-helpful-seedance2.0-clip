@@ -46,8 +46,6 @@ try {
   Copy-Item $ffprobePath $portableRoot
   Copy-Item (Join-Path $projectRoot "src-tauri\tools\FFMPEG_LICENSE.txt") $portableRoot
   Copy-Item (Join-Path $projectRoot "src-tauri\tools\PORTABLE_README.txt") $portableRoot
-
-  Compress-Archive -Path (Join-Path $portableRoot "*") -DestinationPath $zipPath
 }
 finally {
   Pop-Location

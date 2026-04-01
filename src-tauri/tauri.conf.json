@@ -1,7 +1,7 @@
 {
   "$schema": "https://raw.githubusercontent.com/nicepkg/gpt-runner/refs/heads/main/packages/gpt-runner-web/scripts/tauri.conf.schema.json",
   "productName": "Frame Conversion",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "identifier": "com.frameconversion.desktop",
   "build": {
     "frontendDist": "../dist",

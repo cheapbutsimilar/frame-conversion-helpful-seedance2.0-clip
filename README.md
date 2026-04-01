@@ -1,6 +1,6 @@
 # Frame Conversion
 
-![version](https://img.shields.io/badge/version-0.1.1-blue)
+![version](https://img.shields.io/badge/version-0.1.2-blue)
 ![platform](https://img.shields.io/badge/platform-Windows-lightgrey)
 ![tauri](https://img.shields.io/badge/Tauri-2-orange)
 ![react](https://img.shields.io/badge/React-19-61DAFB)
@@ -21,23 +21,29 @@ It probes each source first, keeps the original resolution, matches the source a
 
 ## Screenshots
 
-### Overview
+### Idle Workspace
 
 ![Frame Conversion overview](docs/screenshots/frame-conversion-screen-1.png)
 
-Batch queue, thumbnail card stage, output controls, metadata, and status cards are all visible in the main workspace.
+The empty-state layout keeps the batch queue, thumbnail stage, output controls, metadata card, and status cards visible at the default window size.
 
-### Thumbnail Card Stack
+### Native File Picker
 
-![Frame Conversion thumbnail stack](docs/screenshots/frame-conversion-screen-4.png)
+![Frame Conversion file picker](docs/screenshots/frame-conversion-screen-2.png)
 
-Queued clips surface as a layered thumbnail stack so you can inspect the selected preview before conversion.
+`Add files` opens the native Windows picker so clips can be added directly from the desktop workflow.
 
 ### Queue + Metadata Flow
 
-![Frame Conversion metadata view](docs/screenshots/frame-conversion-screen-3.png)
+![Frame Conversion ready state](docs/screenshots/frame-conversion-screen-3.png)
 
 Each queued item exposes detected FPS, bitrate, codec strategy, duration, and output rule information.
+
+### Thumbnail Preview Stage
+
+![Frame Conversion thumbnail stack](docs/screenshots/frame-conversion-screen-4.png)
+
+Queued clips surface as a layered thumbnail preview stage so you can inspect the selected frame card before conversion.
 
 ## Current Delivery Rules
 
@@ -87,11 +93,10 @@ Artifacts are created under:
 release/
 ```
 
-Typical output paths:
+Typical output path:
 
 ```text
-release/FrameConversion_0.1.1_portable/
-release/FrameConversion_0.1.1_portable.zip
+release/FrameConversion_0.1.2_portable/
 ```
 
 ## Project Structure
@@ -110,3 +115,4 @@ release/             Local portable build artifacts (ignored in git)
 - This repository is source-first and does not commit the large FFmpeg executables.
 - The app is currently packaged for Windows.
 - The current UX is optimized around quick batch cleanup for AI-generated or mixed-frame-rate source clips.
+- The default desktop window size is `974 x 788`.

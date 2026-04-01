@@ -3,7 +3,7 @@
 ## Current State
 
 - Tauri desktop shell is in place
-- React UI is tuned for a compact `960 x 640` workflow
+- React UI is tuned for the current default `974 x 788` workflow
 - Source probing, thumbnail extraction, queueing, conversion, and portable packaging are all wired up
 - Desktop icon assets are generated from `src-tauri/app-icon.svg`
 
@@ -31,6 +31,5 @@ npm run portable:build
 ## Artifact Paths
 
 ```text
-release/FrameConversion_0.1.1_portable/
-release/FrameConversion_0.1.1_portable.zip
+release/FrameConversion_0.1.2_portable/
 ```
