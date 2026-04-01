@@ -23,15 +23,15 @@ It probes each source first, keeps the original resolution, matches the source a
 
 ### Empty Start
 
-![Frame Conversion empty workspace](docs/screenshots/frame-conversion-screen-1.png)
+![Frame Conversion empty workspace](docs/screenshots/frame-conversion-empty-start.png)
 
-The idle workspace starts with an empty queue, a click-or-drop thumbnail stage, and the conversion controls already visible at the default window size.
+The empty workspace shows the full delivery layout immediately, with the tips panel expanded so the click-to-add and drag-and-drop workflow is visible before any clips are queued.
 
 ### Multi-Clip Workspace
 
-![Frame Conversion multi-clip queue](docs/screenshots/frame-conversion-screen-3.png)
+![Frame Conversion multi-clip queue](docs/screenshots/frame-conversion-multi-queue.png)
 
-Once multiple videos are queued, the left-side batch list, stacked thumbnail preview, selected clip metadata, and delivery controls stay aligned in a single workspace.
+Once multiple videos are queued, the batch queue, layered thumbnail stage, selected clip metadata, and output controls stay aligned in one workspace without switching views.
 
 ## Current Delivery Rules
 
