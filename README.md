@@ -1,5 +1,7 @@
 # Frame Conversion
 
+Stop suffering through Seedance 2.0's uneven frame rates. With one click, lock every clip into a stable delivery profile and keep motion smooth even after upscale.
+
 ![version](https://img.shields.io/badge/version-0.1.2-blue)
 ![platform](https://img.shields.io/badge/platform-Windows-lightgrey)
 ![tauri](https://img.shields.io/badge/Tauri-2-orange)
