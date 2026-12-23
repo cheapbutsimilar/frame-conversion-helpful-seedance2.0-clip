@@ -106,3 +106,11 @@ release/             Local portable build artifacts (ignored in git)
 - The app is currently packaged for Windows.
 - The current UX is optimized around quick batch cleanup for AI-generated or mixed-frame-rate source clips.
 - The default desktop window size is `974 x 788`.
+
+## License
+
+The application source code in this repository is licensed under the [MIT License](LICENSE).
+
+### FFmpeg notice
+
+Portable Windows builds may bundle Gyan FFmpeg (`src-tauri/tools/ffmpeg.exe` and `ffprobe.exe`, not committed to this repository). FFmpeg is licensed under the **GNU General Public License v3.0 (GPLv3)** — see [`src-tauri/tools/FFMPEG_LICENSE.txt`](src-tauri/tools/FFMPEG_LICENSE.txt) — and is **not** covered by this repository's MIT License. Frame Conversion invokes `ffmpeg.exe` and `ffprobe.exe` as separate external processes and does not link against FFmpeg libraries. FFmpeg remains under the GPLv3, and anyone distributing builds that include the FFmpeg binaries must also comply with FFmpeg's own GPLv3 obligations, including making the corresponding FFmpeg source available.
